@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+}
+nav u1 {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+nav {
+    width: 80%;
+    margin: 0 auto;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+a:hover {
+    color: blue;
+}
+/* Change the background color */
+body {
+    background-color: lightblue;
+}
+/* Highlight one word */ 
+.highlight {
+color: red;
+font-weight: bold;
+}
+/* Change linnk color when hovering */
+a:hover {
+    color: green;
